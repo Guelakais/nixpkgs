@@ -10884,6 +10884,7 @@ self: super: with self; {
   mcap = callPackage ../development/python-modules/mcap { };
 
   mcap-protobuf-support = callPackage ../development/python-modules/mcap-protobuf-support { };
+
   mcap-ros2-support = callPackage ../development/python-modules/mcap-ros2-support { };
 
   mccabe = callPackage ../development/python-modules/mccabe { };
@@ -18826,6 +18827,8 @@ self: super: with self; {
   ropgadget = callPackage ../development/python-modules/ropgadget { };
 
   ropper = callPackage ../development/python-modules/ropper { };
+
+  rosbag-resurrector = callPackage ../development/python-modules/rosbag-resurrector { };
 
   rosbags = callPackage ../development/python-modules/rosbags { };
 
