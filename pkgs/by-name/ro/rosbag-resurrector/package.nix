@@ -1,1 +1,1 @@
-{ python3Packages }: with python3Packages; toPythonApplication rosbag-resurrector
+{ python3Packages }: python3Packages.toPythonApplication python3Packages.rosbag-resurrector
